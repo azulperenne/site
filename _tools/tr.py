@@ -375,4 +375,6 @@ T = {
 'Video: el metro cruzando un puente con el skyline de Nueva York de fondo':'Video: the subway crossing a bridge with the New York skyline behind',
 'Un futuro sostenible':'A sustainable future',
 'Carretera abierta bajo un cielo inmenso de nubes':'Open highway beneath an immense sky of clouds',
+'Un presente sostenible en Nueva York':'A sustainable present in New York',
+'Un futuro sostenible en el mundo entero':'A sustainable future for the whole world',
 }
