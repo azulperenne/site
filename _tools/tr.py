@@ -374,4 +374,5 @@ T = {
 '✄- - - en construcción - - -':'✄- - - under construction - - -',
 'Video: el metro cruzando un puente con el skyline de Nueva York de fondo':'Video: the subway crossing a bridge with the New York skyline behind',
 'Un futuro sostenible':'A sustainable future',
+'Carretera abierta bajo un cielo inmenso de nubes':'Open highway beneath an immense sky of clouds',
 }
