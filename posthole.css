@@ -21,3 +21,4 @@ input{border-radius:0!important;background:#141415!important;border:1.5px solid 
 .ph-bar{background:#2A2A2B;color:#E8E6E3;text-align:center;padding:12px 16px;font-size:15px;letter-spacing:.08em;line-height:1.5}
 .ph-bar span{white-space:nowrap}
 .ph-bar + div{position:relative}
+body *{font-style:normal!important}
