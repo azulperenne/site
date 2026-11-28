@@ -377,4 +377,5 @@ T = {
 'Carretera abierta bajo un cielo inmenso de nubes':'Open highway beneath an immense sky of clouds',
 'Un presente sostenible en Nueva York':'A sustainable present in New York',
 'Un futuro sostenible en el mundo entero':'A sustainable future for the whole world',
+'¿Cómo ponerme en acción?':'How do I take action?',
 }
