@@ -372,4 +372,5 @@ T = {
 '«me voy para que seas feliz…» , y yo los miraba alejarse con mi sonrisa entre sus manos.':"«I'm leaving so that you can be happy…» , and I watched them walk away with my smile in their hands.",
 'Escribo desde la profundidad de mis adentros. Los árboles que me rodean en Nueva York son la hermosa esperanza de un viaje salvaje donde soy aprendiz del arte y el movimiento. Confío en un mundo eco-sostenible y hago libros sobre ello.':'I write from the depths of my insides. The trees around me in New York are the beautiful hope of a wild journey where I am an apprentice of art and movement. I trust in an eco-sustainable world and I make books about it.',
 '✄- - - en construcción - - -':'✄- - - under construction - - -',
+'Video: el metro cruzando un puente con el skyline de Nueva York de fondo':'Video: the subway crossing a bridge with the New York skyline behind',
 }
