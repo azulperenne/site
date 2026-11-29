@@ -378,4 +378,8 @@ T = {
 'Un presente sostenible en Nueva York':'A sustainable present in New York',
 'Un futuro sostenible en el mundo entero':'A sustainable future for the whole world',
 '¿Cómo ponerme en acción?':'How do I take action?',
+'Mantente en':'Stay in',
+'el portal':'the portal',
+'Entrar ✷':'Enter ✷',
+'Ya estás en el portal ✷':"You're in the portal ✷",
 }

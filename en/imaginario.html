@@ -86,9 +86,28 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
 <div>
 <p class="g" style="margin: 0 0 12px; color: #A9C2D3; font-size: 22px">𖦹</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">Postcards from the road, <em style="color: #D9DEE5">in your inbox</em>.</h2>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">Stay in <em style="color: #D9DEE5">the portal</em>.</h2>
 </div>
-<a href="/en/kit" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #A9C2D3; color: #110E0C; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">Get the Kit</a>
+<form id="portal-form" method="post" style="display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 380px; max-width: 520px" target="portal-sink">
+<label for="portal-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email</label>
+<input id="portal-email" name="email_address" placeholder="your email" required="" style="flex: 1 1 240px; min-height: 52px; padding: 0 18px; color: #FCFBF8; font: inherit; font-size: 16px; box-sizing: border-box" type="email"/>
+<button class="btn" style="min-height: 52px; padding: 0 26px; font: inherit; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer" type="submit">Enter ✷</button>
+<p hidden="" id="portal-ok" style="flex-basis: 100%; margin: 6px 0 0; font-size: 15px; color: #D8D6D3">You're in the portal ✷</p>
+</form>
+<iframe hidden="" name="portal-sink" title=""></iframe>
+<script>
+(function(){
+  /* Pega aquí la dirección de tu formulario de Kit (https://app.kit.com/forms/NÚMERO/subscriptions) para que los correos se guarden. */
+  var PORTAL_FORM_URL='PEGA_AQUI_TU_URL_DE_KIT';
+  var f=document.getElementById('portal-form'), ok=document.getElementById('portal-ok');
+  var ready=/^https:\/\/app\.(kit|convertkit)\.com\/forms\/\d+\/subscriptions$/.test(PORTAL_FORM_URL);
+  if(ready) f.action=PORTAL_FORM_URL;
+  f.addEventListener('submit',function(e){
+    if(!ready){e.preventDefault();console.warn('Portal: falta conectar el formulario — el correo no se guardó.');}
+    ok.hidden=false; f.querySelector('input').value='';
+  });
+})();
+</script>
 </div>
 </section>
 <div aria-label="Enlarged photograph" aria-modal="true" class="fade" hidden="" id="lb" role="dialog" style="position: fixed; inset: 0; z-index: 50; background: rgba(6,1,1,0.94); flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 32px; box-sizing: border-box">
