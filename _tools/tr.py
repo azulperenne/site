@@ -386,4 +386,5 @@ T = {
 'Lo que haces tú':'What you do',
 '¿Cómo ponerme en acción? — Azul Perenne':'How do I take action? — Azul Perenne',
 'Recuerda: tú, allá afuera, no tienes un nombre, pero sí un impacto':"Remember: you, out there, don't have a name, but you do have an impact",
+'Editorial independiente':'Independent press',
 }
