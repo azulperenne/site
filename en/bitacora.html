@@ -30,6 +30,15 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 @keyframes nadar{0%,100%{transform:rotate(var(--r)) scaleX(var(--f)) translateY(0)}50%{transform:rotate(calc(var(--r) + 4deg)) scaleX(var(--f)) translateY(-10px)}}
 .pez{display:block;animation:nadar 6s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.pez{animation:none;transform:rotate(var(--r)) scaleX(var(--f))}}
+.franja{position:relative;width:100vw;margin-left:calc(50% - 50vw);overflow:hidden}
+.franja-v{height:520px}
+.franja-v .lado{position:absolute;top:0;bottom:0;background:url(/images/virasana-escritura.webp) 0 0/auto 100% repeat-x}
+.franja-v .izq{left:0;right:calc(50% + 181px);background-position:right center}
+.franja-v .der{left:calc(50% + 181px);right:0;background-position:left center}
+.franja-v .cuerpo{position:absolute;top:0;left:50%;width:362px;height:100%;transform:translateX(-50%);background:url(/images/virasana-camila.webp) center/100% 100% no-repeat}
+.franja-p{height:460px;margin-top:90px;background:url(/images/pelo-largo-camila.webp) center/auto 100% repeat-x}
+@media (max-width:600px){.franja-v{height:400px}.franja-v .cuerpo{width:278px}.franja-v .izq{right:calc(50% + 139px)}.franja-v .der{left:calc(50% + 139px)}.franja-p{height:360px}}
+body{overflow-x:hidden}
 </style>
 <link href="/vintage.css" rel="stylesheet"/>
 <link href="/artesanal.css?v=10" rel="stylesheet"/>
@@ -100,17 +109,17 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 </div>
 <p style="margin: 0; max-width: 380px; font-size: 17px; line-height: 1.6; color: #B4B8BE">Body and support. The body is the path.</p>
 </div>
-<figure style="margin: 0 auto 64px; max-width: 620px">
-<img alt="Page from Camila's practice notebook: a study of Virasana, a body seated on a block surrounded by handwritten notes about the pelvis, the spine and the blocks" loading="lazy" src="/images/virasana-camila.webp" style="width: 100%; height: auto; display: block; filter: none"/>
+<figure style="margin: 0 0 64px">
+<div aria-label="Page from Camila's practice notebook: a study of Virasana, a body seated on a block surrounded by handwritten notes about the pelvis, the spine and the blocks" class="franja franja-v" role="img">
+<div class="lado izq"></div><div class="cuerpo"></div><div class="lado der"></div>
+</div>
 <figcaption style="margin: 16px 0 0; text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: #B4B8BE">Virasana — from my practice notebook.</figcaption>
 </figure>
 <p style="margin: 0; text-align: center; font-size: 15px; letter-spacing: 0.3em; text-transform: uppercase; color: #A7A5A2">✄- - - under construction - - -</p>
 </div>
 </section>
-<section id="escritos" style="max-width: 1240px; margin: 0 auto; padding: 120px 5%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-<figure style="flex: 1 1 320px; max-width: 440px; margin: 0; position: sticky; top: 40px">
-<img alt="Ink drawing by Camila: a woman with long black hair streaked with white lines, looking sideways, holding a cigarette" loading="lazy" src="/images/pelo-largo-camila.webp" style="width: 100%; height: auto; display: block; border-radius: 2px; filter: none"/>
-</figure>
+<div aria-label="Ink drawing by Camila: a woman with long black hair streaked with white lines, looking sideways, holding a cigarette" class="franja franja-p" role="img"></div>
+<section id="escritos" style="max-width: 1240px; margin: 0 auto; padding: 70px 5% 120px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
 <div style="flex: 1 1 480px">
 <p class="g" style="margin: 0 0 12px; color: #A9C2D3; font-size: 22px">໑</p>
 <h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic; font-size: clamp(44px, 5.4vw, 72px); line-height: 1">Crisalia Ediciones</h2>
