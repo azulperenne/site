@@ -10,6 +10,7 @@
 <style>
 body{margin:0;background:#141415;color:#E8E6E3}
 .wrap{max-width:1200px;margin:0 auto;padding:60px 5% 120px}
+body{overflow-x:hidden}
 h2{font-size:22px;font-weight:400;letter-spacing:.08em;margin:110px 0 10px}
 p.d{color:#A7A5A2;margin:0 0 34px;font-size:15px;line-height:1.6;max-width:720px}
 .row{display:flex;flex-wrap:wrap;gap:60px;align-items:center;justify-content:center}
@@ -46,11 +47,25 @@ p.d{color:#A7A5A2;margin:0 0 34px;font-size:15px;line-height:1.6;max-width:720px
 @keyframes abreL{0%,15%,100%{transform:none;opacity:0}50%,65%{transform:translateX(-140px) rotate(-4deg);opacity:.7}}
 @keyframes abreR{0%,15%,100%{transform:none;opacity:0}50%,65%{transform:translateX(170px) rotate(4deg);opacity:.7}}
 @media (prefers-reduced-motion:reduce){.split img.l,.split img.r{animation:none}}
+/* 8 linterna en franja que llega a los bordes */
+.band{position:relative;height:480px;width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;cursor:crosshair;touch-action:pan-y}
+.band .layer{position:absolute;inset:0;background-repeat:repeat-x;background-position:center;background-size:auto 100%}
+.band .dim{opacity:.09}
+.band .lit{-webkit-mask-image:radial-gradient(circle var(--r,0px) at var(--x,50%) var(--y,50%),#000 35%,transparent 100%);mask-image:radial-gradient(circle var(--r,0px) at var(--x,50%) var(--y,50%),#000 35%,transparent 100%);transition:-webkit-mask-size .2s}
+.band::before,.band::after{content:"";position:absolute;left:0;right:0;height:70px;z-index:2;pointer-events:none}
+.band::before{top:0;background:linear-gradient(#141415,transparent)}
+.band::after{bottom:0;background:linear-gradient(transparent,#141415)}
 </style>
 </head>
 <body>
 <div class="wrap">
 <p style="font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#80A3B9">✄- - - prueba de movimiento para tus dibujos</p>
+
+<h2>8 · Linterna en una franja que llega a los bordes</h2>
+<p class="d">Tu dibujo se repite hacia los lados hasta los bordes de la pantalla, todo en la oscuridad. Pasa el cursor (o el dedo) y la luz va descubriendo la escritura y el cuerpo.</p>
+<div class="band" style="--img:url(/images/virasana-camila.webp)"><div class="layer dim" style="background-image:url(/images/virasana-camila.webp)"></div><div class="layer lit" style="background-image:url(/images/virasana-camila.webp)"></div></div>
+<div style="height:60px"></div>
+<div class="band"><div class="layer dim" style="background-image:url(/images/pelo-largo-camila.webp)"></div><div class="layer lit" style="background-image:url(/images/pelo-largo-camila.webp)"></div></div>
 
 <h2>7 · Las letras se abren hacia los lados</h2>
 <p class="d">El cuerpo se queda quieto en el centro y tus notas escritas a mano se separan hacia la izquierda y la derecha, como si las palabras se expandieran desde el cuerpo, y luego vuelven a su lugar.</p>
@@ -92,6 +107,14 @@ document.querySelectorAll('.torch').forEach(function(t){
   function mv(x,y){var r=t.getBoundingClientRect();lit.style.setProperty('--r','170px');lit.style.setProperty('--x',((x-r.left)/r.width*100)+'%');lit.style.setProperty('--y',((y-r.top)/r.height*100)+'%');}
   t.addEventListener('mousemove',function(e){mv(e.clientX,e.clientY)});
   t.addEventListener('touchmove',function(e){mv(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+  t.addEventListener('mouseleave',function(){lit.style.setProperty('--r','0px')});
+});
+document.querySelectorAll('.band').forEach(function(t){
+  var lit=t.querySelector('.lit');
+  function mv(x,y){var r=t.getBoundingClientRect();lit.style.setProperty('--r','200px');lit.style.setProperty('--x',(x-r.left)+'px');lit.style.setProperty('--y',(y-r.top)+'px');}
+  t.addEventListener('mousemove',function(e){mv(e.clientX,e.clientY)});
+  t.addEventListener('touchmove',function(e){mv(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+  t.addEventListener('touchstart',function(e){mv(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
   t.addEventListener('mouseleave',function(){lit.style.setProperty('--r','0px')});
 });
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on')}else{e.target.classList.remove('on')}})},{threshold:.25});
