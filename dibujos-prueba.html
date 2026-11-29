@@ -36,11 +36,27 @@ p.d{color:#A7A5A2;margin:0 0 34px;font-size:15px;line-height:1.6;max-width:720px
 .a6{opacity:0;transform:translateY(60px) rotate(-4deg) scale(.92);transition:opacity 1.6s ease,transform 1.6s cubic-bezier(.2,.8,.2,1)}
 .a6.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.a1,.a2,.a3,.a5{animation:none}.a6{opacity:1;transform:none}}
+/* 7 las letras se abren hacia los lados */
+.split{position:relative;display:inline-block;height:440px}
+.split img{height:440px;width:auto;display:block}
+.split img.l,.split img.r{position:absolute;top:0;left:0}
+.split img.c{position:relative;z-index:1}
+.split img.l{clip-path:inset(0 72% 0 0);animation:abreL 7s ease-in-out infinite}
+.split img.r{clip-path:inset(0 0 0 58%);animation:abreR 7s ease-in-out infinite}
+@keyframes abreL{0%,15%,100%{transform:none;opacity:0}50%,65%{transform:translateX(-140px) rotate(-4deg);opacity:.7}}
+@keyframes abreR{0%,15%,100%{transform:none;opacity:0}50%,65%{transform:translateX(170px) rotate(4deg);opacity:.7}}
+@media (prefers-reduced-motion:reduce){.split img.l,.split img.r{animation:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <p style="font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#80A3B9">✄- - - prueba de movimiento para tus dibujos</p>
+
+<h2>7 · Las letras se abren hacia los lados</h2>
+<p class="d">El cuerpo se queda quieto en el centro y tus notas escritas a mano se separan hacia la izquierda y la derecha, como si las palabras se expandieran desde el cuerpo, y luego vuelven a su lugar.</p>
+<div class="row" style="padding:0 180px">
+<div class="split"><img class="c" src="/images/virasana-camila.webp" alt=""><img class="l" src="/images/virasana-camila.webp" alt=""><img class="r" src="/images/virasana-camila.webp" alt=""></div>
+</div>
 
 <h2>1 · Respiran y flotan</h2>
 <p class="d">Se mecen y suben y bajan despacio, como tus peces y la mariposa. Bordes disueltos en el negro.</p>
