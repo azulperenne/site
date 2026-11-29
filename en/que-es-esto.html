@@ -130,9 +130,18 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <p class="g" style="margin: 36px 0 0; font-size: 22px; color: #A9C2D3">꩜</p>
 </div>
 </section>
-<section style="padding: 40px 5% 140px; text-align: center">
-<a class="btn btn-b" href="/en/kit" style="display: inline-block; background: #80A3B9; color: #110E0C; padding: 16px 28px; border-radius: 999px; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">Get the Kit</a>
+<section style="background: #16171B; border-top: 1px solid #3A3F47; padding: 80px 5%">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">Stay in <em style="color: #D9DEE5">the portal</em>.</h2>
+<form class="portal-form" method="post" style="display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 380px; max-width: 520px" target="portal-sink">
+<input aria-label="Email" name="email_address" placeholder="your email" required="" style="flex: 1 1 240px; min-height: 52px; padding: 0 18px; color: #FCFBF8; font: inherit; font-size: 16px; box-sizing: border-box" type="email"/>
+<button class="btn" style="min-height: 52px; padding: 0 26px; font: inherit; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer" type="submit">Enter ✷</button>
+<p class="portal-ok" hidden="" style="flex-basis: 100%; margin: 6px 0 0; font-size: 15px; color: #D8D6D3">You're in the portal ✷</p>
+</form>
+<iframe hidden="" name="portal-sink" title=""></iframe>
+</div>
 </section>
+<script src="/portal.js"></script>
 <footer style="border-top: 1px solid #1F2024; padding: 64px 5% 48px">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
 <div>
@@ -142,7 +151,6 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <nav class="nav" style="display: flex; flex-wrap: wrap; gap: 14px 32px; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">
 <a href="/en/imaginario">Imaginario</a>
 <a href="/en/bitacora">Logbook</a>
-<a href="/en/kit">The Kit</a>
 <a href="/en/#sobre">About Azul</a>
 <span style="color: #80A3B9">Instagram [@USERNAME]</span>
 </nav>

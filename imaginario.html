@@ -102,19 +102,7 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <p id="portal-ok" hidden style="flex-basis: 100%; margin: 6px 0 0; font-size: 15px; color: #D8D6D3">Ya estás en el portal ✷</p>
 </form>
 <iframe name="portal-sink" title="" hidden></iframe>
-<script>
-(function(){
-  /* Pega aquí la dirección de tu formulario de Kit (https://app.kit.com/forms/NÚMERO/subscriptions) para que los correos se guarden. */
-  var PORTAL_FORM_URL='PEGA_AQUI_TU_URL_DE_KIT';
-  var f=document.getElementById('portal-form'), ok=document.getElementById('portal-ok');
-  var ready=/^https:\/\/app\.(kit|convertkit)\.com\/forms\/\d+\/subscriptions$/.test(PORTAL_FORM_URL);
-  if(ready) f.action=PORTAL_FORM_URL;
-  f.addEventListener('submit',function(e){
-    if(!ready){e.preventDefault();console.warn('Portal: falta conectar el formulario — el correo no se guardó.');}
-    ok.hidden=false; f.querySelector('input').value='';
-  });
-})();
-</script>
+<script src="/portal.js"></script>
 </div>
 </section>
 

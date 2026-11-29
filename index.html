@@ -87,7 +87,6 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <p class="rise3" style="margin: 28px 0 0; max-width: 620px; font-size: 13px; line-height: 1.7; letter-spacing: 0.22em; text-transform: uppercase; color: #D9DEE5">Un refugio creativo para quienes buscan sentido en lo invisible y lo visible…</p>
 <p class="rise3" style="margin: 12px 0 0; max-width: 560px; font-size: 21px; line-height: 1.5; font-style: italic; font-weight: 300; color: #FCFBF8">La naturaleza no es solo verde, también es <span style="color: #80A3B9">azul</span>…</p>
 <div class="rise3" style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px">
-<a href="/kit" class="btn btn-b" style="background: #80A3B9; color: #110E0C; padding: 16px 28px; border-radius: 999px; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">Recibe el Kit</a>
 <a href="/imaginario" class="btn btn-o" style="border: 1px solid rgba(252,251,248,0.5); color: #FCFBF8; padding: 15px 28px; border-radius: 999px; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">Ver Imaginario</a>
 </div>
 </div>
@@ -189,7 +188,7 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <p style="margin: 0 auto 40px; max-width: 520px; font-size: 20px; line-height: 1.6; color: #E6E7E9">Siéntete en casa.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
 <a href="/que-es-esto" class="btn btn-o" style="display: inline-flex; align-items: center; gap: 12px; border: 1px solid rgba(252,251,248,0.5); color: #FCFBF8; padding: 16px 30px; border-radius: 999px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase">¿Qué es esto? <span class="g" style="color: #A9C2D3; letter-spacing: 0">✷</span></a>
-<a href="/kit" class="btn btn-o" style="display: inline-flex; align-items: center; gap: 12px; border: 1px solid rgba(252,251,248,0.5); color: #FCFBF8; padding: 16px 30px; border-radius: 999px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase">¿Cómo ponerme en acción? <span class="g" style="color: #A9C2D3; letter-spacing: 0">ϟ</span></a>
+<a href="#puente" class="btn btn-o" style="display: inline-flex; align-items: center; gap: 12px; border: 1px solid rgba(252,251,248,0.5); color: #FCFBF8; padding: 16px 30px; border-radius: 999px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase">¿Cómo ponerme en acción? <span class="g" style="color: #A9C2D3; letter-spacing: 0">ϟ</span></a>
 </div>
 </section>
 
@@ -206,22 +205,18 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 </div>
 </section>
 
-<section style="padding: 120px 5%">
-<div style="max-width: 1180px; margin: 0 auto; background: #16171B; border: 1px solid #3A3F47; border-radius: 6px; display: flex; flex-wrap: wrap; overflow: hidden">
-<div class="zoom" style="flex: 1 1 360px; min-height: 420px"><img src="images/185cf54845b611c177fdcf45ef51d616.jpg" alt="Nubes inmensas sobre un camino abierto" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-<div style="flex: 1 1 440px; padding: 64px 56px; box-sizing: border-box">
-<p class="g" style="margin: 0 0 18px; color: #A9C2D3; font-size: 22px">𖦹</p>
-<h2 style="margin: 0 0 18px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(40px, 4.6vw, 60px); line-height: 1.02">El <em style="color: #D9DEE5">Kit</em> Perenne</h2>
-<p style="margin: 0 0 32px; font-size: 18px; line-height: 1.65; color: #E6E7E9">Una práctica, un ritual y cartas desde el camino, directo a tu correo.</p>
-<form onsubmit="event.preventDefault();try{sessionStorage.setItem('kitEmail',document.getElementById('m-email').value)}catch(e){}location.href='/kit'" style="display: flex; flex-wrap: wrap; gap: 12px">
-<label for="m-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Correo electrónico</label>
-<input id="m-email" type="email" placeholder="tu correo electrónico" style="flex: 1 1 240px; min-height: 52px; padding: 0 20px; border-radius: 999px; border: 1px solid #6B6F76; background: #101114; color: #FCFBF8; font: inherit; font-size: 16px">
-<button type="submit" class="btn btn-b" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border: 0; border-radius: 999px; background: #80A3B9; color: #110E0C; font: inherit; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer">Quiero el kit</button>
+<section style="background: #16171B; border-top: 1px solid #3A3F47; padding: 80px 5%">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">Mantente en <em style="color: #D9DEE5">el portal</em>.</h2>
+<form class="portal-form" method="post" target="portal-sink" style="display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 380px; max-width: 520px">
+<input name="email_address" type="email" required placeholder="tu correo electrónico" aria-label="Correo electrónico" style="flex: 1 1 240px; min-height: 52px; padding: 0 18px; color: #FCFBF8; font: inherit; font-size: 16px; box-sizing: border-box">
+<button type="submit" class="btn" style="min-height: 52px; padding: 0 26px; font: inherit; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer">Entrar ✷</button>
+<p class="portal-ok" hidden style="flex-basis: 100%; margin: 6px 0 0; font-size: 15px; color: #D8D6D3">Ya estás en el portal ✷</p>
 </form>
-<p style="margin: 18px 0 0; font-size: 13px; color: #9EA3AA">Esto no es solo un newsletter, es un portal.</p>
-</div>
+<iframe name="portal-sink" title="" hidden></iframe>
 </div>
 </section>
+<script src="/portal.js"></script>
 
 <footer style="border-top: 1px solid #1F2024; padding: 64px 5% 48px">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
@@ -232,7 +227,6 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <nav class="nav" style="display: flex; flex-wrap: wrap; gap: 14px 32px; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">
 <a href="/imaginario">Imaginario</a>
 <a href="/bitacora">Bitácora</a>
-<a href="/kit">El Kit</a>
 <a href="/que-es-esto">¿Qué es esto?</a>
 <a href="#sobre">Sobre Azul</a>
 <span style="color: #80A3B9">Instagram [@USUARIO]</span>

@@ -70,12 +70,18 @@ a{color:#80A3B9;text-decoration:none}a:hover{color:#A9C2D3}
 <p style="margin: 64px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 26px; color: #80A3B9">Azul.</p>
 </article>
 <nav class="pn" aria-label="Más escritos" style="max-width: 760px; margin: 0 auto; padding: 0 5% 40px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; border-top: 1px solid #2B2C30"><a href="/escritos/iluminada"><span style="display:block; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #80A3B9">← Anterior</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Iluminada 𖤓</span></a><a href="/escritos/cortando-las-flores-crecen-las-raices" style="text-align: right"><span style="display:block; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #80A3B9">Siguiente →</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px">cortando las flores, crecen las raíces</span></a></nav>
-<section style="background: #16171B; border-top: 1px solid #3A3F47; padding: 72px 5%">
+<section style="background: #16171B; border-top: 1px solid #3A3F47; padding: 80px 5%">
 <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.05">Cada nuevo escrito, <em style="color: #D9DEE5">primero en tu correo</em>.</h2>
-<a href="/kit" class="btn" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #80A3B9; color: #110E0C; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase">Recibe el Kit</a>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(36px, 4vw, 52px); line-height: 1.05">Mantente en <em style="color: #D9DEE5">el portal</em>.</h2>
+<form class="portal-form" method="post" target="portal-sink" style="display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 380px; max-width: 520px">
+<input name="email_address" type="email" required placeholder="tu correo electrónico" aria-label="Correo electrónico" style="flex: 1 1 240px; min-height: 52px; padding: 0 18px; color: #FCFBF8; font: inherit; font-size: 16px; box-sizing: border-box">
+<button type="submit" class="btn" style="min-height: 52px; padding: 0 26px; font: inherit; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer">Entrar ✷</button>
+<p class="portal-ok" hidden style="flex-basis: 100%; margin: 6px 0 0; font-size: 15px; color: #D8D6D3">Ya estás en el portal ✷</p>
+</form>
+<iframe name="portal-sink" title="" hidden></iframe>
 </div>
 </section>
+<script src="/portal.js"></script>
 <footer style="border-top: 1px solid #1F2024; padding: 48px 5%">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 28px">Azul Perenne</p>
