@@ -382,4 +382,7 @@ T = {
 'el portal':'the portal',
 'Entrar ✷':'Enter ✷',
 'Ya estás en el portal ✷':"You're in the portal ✷",
+'Que tu lado místico tenga un impacto sostenible en el mundo.':'May your mystical side have a sustainable impact on the world.',
+'Lo que haces tú':'What you do',
+'¿Cómo ponerme en acción? — Azul Perenne':'How do I take action? — Azul Perenne',
 }
